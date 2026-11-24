@@ -32,11 +32,9 @@ Runtimes, cloud computers, dedicated email/phone gateways, app integration layer
 
 ## ⚡ Quick Layer Overview
 
-
 ### Autonomous AI Employee Platforms
 
 Full-stack frameworks and workspace clients for managing persistent AI team members with specialized roles.
-
 
 | Tool / Framework | Role | Deployment | License | ★ |
 |---|---|---|---|---:|
@@ -45,12 +43,9 @@ Full-stack frameworks and workspace clients for managing persistent AI team memb
 | [CrewMeld](https://github.com/proinsight-io/crewmeld) | Digital Workforce Platform | Enterprise Self-hosted | Proprietary / Source-available | 964 |
 | [Zero Employee Company](https://github.com/AnthonyDavidAdams/zero-employee-company-book) | Paperclip Architecture | Open Spec & Blueprint | CC0 | 721 |
 
-
-
 ### Desktop & Execution Sandboxes (Computer Use)
 
 Secure environments giving AI agents mouse, keyboard, and display access to drive desktop software.
-
 
 | Tool / Framework | Role | Deployment | License | ★ |
 |---|---|---|---|---:|
@@ -59,12 +54,9 @@ Secure environments giving AI agents mouse, keyboard, and display access to driv
 | [Computer Agent](https://github.com/suitedaces/computer-agent) | Local OS Control | Desktop App | MIT | 702 |
 | [Korgo Bot](https://github.com/nickvasilescu/korgo-bot) | Persistent Orgo Worker | Node.js / Cloud | MIT | 38 |
 
-
-
 ### Communication, Identity & Integrations
 
 Gateways giving AI bots dedicated email inboxes, phone numbers, and app connections.
-
 
 | Tool / Framework | Role | Deployment | License | ★ |
 |---|---|---|---|---:|
@@ -72,15 +64,11 @@ Gateways giving AI bots dedicated email inboxes, phone numbers, and app connecti
 | [AgentPhone MCP](https://github.com/AgentPhone-AI/agentphone-mcp) | Voice & SMS Gateway | MCP Server / Node.js | MIT | 125 |
 | [AgentMail Toolkit](https://github.com/agentmail-to/agentmail-toolkit) | Dedicated Agent Inbox | Python / CLI | MIT | 108 |
 
-
-
 ---
 
 ## 🔍 Detailed Component Decision Breakdown
 
-
 ### 📌 Autonomous AI Employee Platforms
-
 
 #### [Bops](https://github.com/OrgoAI/bops) · ★216
 
@@ -128,7 +116,6 @@ Blueprint and code patterns for running a zero-headcount company driven entirely
 
 ### 📌 Desktop & Execution Sandboxes (Computer Use)
 
-
 #### [Agent Desktop](https://github.com/lahfir/agent-desktop) · ★1,779
 
 > **Role:** Native UI Access · **Deployment:** `Rust Native Binary` · **License:** `Apache-2.0`
@@ -174,7 +161,6 @@ Persistent AI bots with built-in Orgo cloud computer use for background long-hor
 ---
 
 ### 📌 Communication, Identity & Integrations
-
 
 #### [Composio](https://github.com/ComposioHQ/composio) · ★30,474
 
