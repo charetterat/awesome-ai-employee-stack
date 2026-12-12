@@ -7,6 +7,18 @@
       "description": "Full-stack frameworks and workspace clients for managing persistent AI team members with specialized roles.",
       "items": [
         {
+          "name": "Agent Barn",
+          "repo": "aai-labs/agent-barn",
+          "url": "https://github.com/aai-labs/agent-barn",
+          "stars": 118,
+          "deployment": "Self-hosted / Kubernetes (Helm)",
+          "license": "Apache-2.0",
+          "role": "Self-hosted Agent Control Plane",
+          "what": "An open-source control plane for AI agents: a team talks to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub and Confluence, and every conversation, tool call, log and cost is recorded.",
+          "key_capabilities": "Slack/Teams/Telegram/Discord/email access, Jira and GitHub and Confluence integrations, per-agent model keys, full run logs with cost tracking, runs Hermes and OpenClaw runtimes",
+          "limitations": "Self-hosted only, no hosted tier; requires a Kubernetes cluster and Helm, with PostgreSQL in your own namespace."
+        },
+        {
           "name": "Bops",
           "repo": "OrgoAI/bops",
           "url": "https://github.com/OrgoAI/bops",
